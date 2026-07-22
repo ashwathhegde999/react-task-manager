@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-slate-900 text-slate-50 min-h-screen antialiased;
+  background-image: radial-gradient(circle at top, #1e1b4b 0%, #0f172a 100%);
+  background-attachment: fixed;
+}
